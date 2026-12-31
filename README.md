@@ -16,3 +16,11 @@ Fun Fact - a group of rhinos is called a crash.
 Well the very first thing to learn or understand about C++ is that it is an object oriented programming such as Java which means that objects can be used in classes where they can be called using inheritance, polymorphism techniques, etc etc and these OOP languages gives users or programmers easier access to programs and allows code to be reused compared to the development cost. 
 
 The reason why C++ is the most popular programming language is because it is a low level language that allows you to play around with the memory which comes into a very important part of competitive programming where time is money because if you know how to handle your code that is written in memory, you can save of valuable seconds and be efficient with your code if can manipulate around the memory and have full control over it. 
+
+
+Unlike python where you use print("Hello World") 
+
+C++ is a more difficult language to write hello world because here you write it like this -> cout "Hello World";
+
+Notice that there is a semi colon in C++ because that indicates that the line has ended and that the terminal just ends on that line instead of reading another line. If you were to run in a compiler the terminal will give out an output of the time taken to compile that line or code along with the output which in this case would be Hello World but there would be an estimated time as well. Should not be more than a few milliseconds or nanoseconds but something lie 0.012 seconds which shows you why C++ is very 
+popular because it deals with the memory all the time. 
