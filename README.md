@@ -24,3 +24,13 @@ C++ is a more difficult language to write hello world because here you write it 
 
 Notice that there is a semi colon in C++ because that indicates that the line has ended and that the terminal just ends on that line instead of reading another line. If you were to run in a compiler the terminal will give out an output of the time taken to compile that line or code along with the output which in this case would be Hello World but there would be an estimated time as well. Should not be more than a few milliseconds or nanoseconds but something lie 0.012 seconds which shows you why C++ is very 
 popular because it deals with the memory all the time. 
+
+
+
+For now, you need to understand that this line appears in all of your C++ code because this helps you load objects and libraries where you can use tools but for now just understand that this is the header line for all your C++ code: #include <iostream>
+
+A very important discovery that was made today is that C++ is case sensitive, which means that cout and Cout are completely 2 different things so I need to be 100% sure of what I am typing in the VS code IDE as a small error like this could cost me time.
+
+
+
+
