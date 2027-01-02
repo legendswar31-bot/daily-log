@@ -32,5 +32,13 @@ For now, you need to understand that this line appears in all of your C++ code b
 A very important discovery that was made today is that C++ is case sensitive, which means that cout and Cout are completely 2 different things so I need to be 100% sure of what I am typing in the VS code IDE as a small error like this could cost me time.
 
 
+As usual, int main() is a main function where all of your main code is return and to end this function you have to end the code with this statement: return 0; which a curly bracket because int main() { has a curly bracket to begin with. 
+
+
+cout is used in C++ instead of just print in python but here cout is used as an object with the << brackets to make sure that that string written after that is printed and in this case we wrote this: 
+
+cout<<"Hello World";
+
+For now understand that you dont need to end the string with >> because the semi colon ends the entire line and as usual the string characters are read by "" - double colons. 
 
 
